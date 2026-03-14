@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عبدالله مصطفى | مطور واجهات ويب ومتاجر ألعاب رقمية</title>
+  <meta name="description" content="الملف الشخصي للمطور عبدالله مصطفى، مطور واجهات ويب ومتخصص في تطوير متاجر شحن الألعاب الرقمية وتجارب الويب الحديثة." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- شريط تقدم التمرير -->
+  <div class="scroll-progress">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- تأثيرات الخلفية -->
+  <div class="bg-effects">
+    <div class="bg-effects__orb bg-effects__orb--one"></div>
+    <div class="bg-effects__orb bg-effects__orb--two"></div>
+    <div class="bg-effects__grid"></div>
+  </div>
+
+  <!-- الهيدر والقائمة -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav__brand">
+        <img src="https://i.pinimg.com/736x/f0/18/a7/f018a7e2f06f621b2b9259a15e69aff9.jpg" alt="عبدالله مصطفى" class="nav__profile-image">
+        <span class="nav__brand-text">
+          <span class="nav__name">Abdullah Mustafa</span>
+          <span class="nav__role">مطور واجهات ويب | مقيم في مصر</span>
+        </span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="القائمة">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about" class="nav__link">نبذة عني</a></li>
+        <li><a href="#skills" class="nav__link">المهارات</a></li>
+        <li><a href="#projects" class="nav__link">المشاريع</a></li>
+        <li><a href="#services" class="nav__link">الخدمات</a></li>
+        <li><a href="#achievements" class="nav__link">الإنجازات</a></li>
+        <li><a href="#contact" class="nav__link nav__link--primary">تواصل معي</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- قسم الهيرو -->
+    <section class="hero" id="hero">
+      <div class="container hero__content">
+        <div class="hero__text">
+          <span class="hero__eyebrow">متاح للعمل الحر والتعاون عن بُعد</span>
+          <h1 class="hero__title">
+            <span class="hero__title-accent">عبدالله</span> مصطفى
+          </h1>
+          <p class="hero__subtitle">
+            <span>Frontend Web Developer</span>
+            <span class="hero__dot">•</span>
+            <span>Digital Gaming Services Developer</span>
+          </p>
+          <p class="hero__description">
+            أنا مطور ويب شغوف بالتقنية والألعاب الرقمية، أعمل على تطوير مواقع حديثة وتجارب مستخدم مميزة
+            مع اهتمام خاص بالمواقع والمتاجر المرتبطة بالألعاب وخدمات الشحن الرقمي. أركز على بناء واجهات
+            جذابة وسريعة ومتجاوبة مع جميع الأجهزة، مع إضافة تأثيرات حركية محسوبة لتحسين تجربة المستخدم.
+          </p>
+          <p class="hero__description">
+            إلى جانب البرمجة، أدير متجرًا لشحن الألعاب الرقمية وأسعى إلى تطوير حلول رقمية تساعد اللاعبين
+            في الحصول على خدمات الشحن بسرعة وأمان وبواجهة تشبه متاجر الألعاب الاحترافية.
+          </p>
+          <div class="hero__ctas">
+            <a href="#projects" class="btn btn--primary">عرض الأعمال</a>
+            <a href="#contact" class="btn btn--ghost">تواصل معي</a>
+          </div>
+          <div class="hero__meta">
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">مجال التركيز</span>
+              <span class="hero__meta-value">واجهات ويب عصرية · متاجر شحن ألعاب · تجربة مستخدم تفاعلية</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="hero__meta-label">التقنيات</span>
+              <span class="hero__meta-value">HTML · CSS · JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-avatar card-glass reveal-on-scroll" data-reveal-delay="0">
+            <div class="hero-avatar__circle">
+              <img
+                src="https://i.pinimg.com/736x/e6/5a/66/e65a669a75d9911df9a10f59d2a3aafb.jpg"
+                alt="صورة المطور عبدالله مصطفى"
+                class="hero-avatar__image"
+              />
+            </div>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat card-glass reveal-on-scroll" data-reveal-delay="120">
+              <span class="hero__stat-label">مشاريع منجزة</span>
+              <span class="hero__stat-value">+24</span>
+            </div>
+            <div class="hero__stat card-glass reveal-on-scroll" data-reveal-delay="180">
+              <span class="hero__stat-label">مجال العمل</span>
+              <span class="hero__stat-value hero__stat-value--mono">Web · Gaming · UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll-indicator">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">مرر لأسفل</span>
+      </a>
+    </section>
+
+    <!-- نبذة عني -->
+    <section class="section" id="about">
+      <div class="container section__inner section__inner--split">
+        <div class="section__header">
+          <p class="section__eyebrow">نبذة عني</p>
+          <h2 class="section__title">مطور ويب شغوف بعالم الألعاب الرقمية.</h2>
+          <p class="section__description">
+            أنا <strong>عبدالله مصطفى</strong>، مطور واجهات ويب شاب أعمل على بناء تجارب ويب حديثة ومصممة
+            بعناية، مع تركيز خاص على المنصات والمتاجر المرتبطة بالألعاب وخدمات الشحن الرقمي.
+          </p>
+          <p class="section__description">
+            أعمل على دمج تصميم واجهات احترافية مع أداء عالٍ وتجربة استخدام سلسة، بحيث يحصل اللاعب أو
+            الزائر على رحلة واضحة وسريعة من لحظة دخوله للموقع وحتى إتمام عملية الشراء أو التصفح.
+          </p>
+        </div>
+
+        <div class="about__details card-glass">
+          <h3 class="about__title">ما الذي أعمل عليه الآن؟</h3>
+          <ul class="about__list">
+            <li>تطوير مواقع ويب حديثة بواجهة داكنة مستوحاة من عالم الألعاب.</li>
+            <li>تصميم واجهات مستخدم مخصصة لمتاجر شحن الألعاب والخدمات الرقمية.</li>
+            <li>إنشاء صفحات <strong>Landing Page</strong> احترافية لحملات ومنتجات رقمية.</li>
+            <li>بناء أنظمة عرض واضحة للمنتجات والباقات والخدمات.</li>
+            <li>تطوير مواقع متخصصة لخدمات الشحن الرقمي للألعاب مع تجربة آمنة وسريعة.</li>
+          </ul>
+          <div class="about__tags">
+            <span class="tag">Gaming UI</span>
+            <span class="tag">Digital Top‑Up</span>
+            <span class="tag">Landing Pages</span>
+            <span class="tag">Modern Frontend</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المهارات -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="section__eyebrow">المهارات</p>
+          <h2 class="section__title">مجموعة مهارات موجهة للويب والألعاب.</h2>
+          <p class="section__description section__description--narrow">
+            أركز على أساسيات قوية في البرمجة مع حس تصميمي يناسب عالم الألعاب والمتاجر الرقمية، باستخدام
+            أحدث أساليب تصميم الواجهات وتجربة المستخدم.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- برمجة وتطوير -->
+          <article class="skill-card card-glass">
+            <h3 class="skill-card__title">HTML</h3>
+            <p class="skill-card__text">كتابة هيكل نظيف ومرن ومتوافق مع محركات البحث.</p>
+            <div class="skill-card__meter">
+              <div class="skill-card__fill" style="--skill-level: 92%"></div>
+            </div>
+            <span class="skill-card__value">متقدم</span>
+          </article>
+
+          <article class="skill-card card-glass">
+            <h3 class="skill-card__title">CSS</h3>
+            <p class="skill-card__text">تصميم واجهات داكنة وحديثة مع تأثيرات حركية ناعمة.</p>
+            <div class="skill-card__meter">
+              <div class="skill-card__fill" style="--skill-level: 90%"></div>
+            </div>
+            <span class="skill-card__value">متقدم</span>
+          </article>
+
+          <article class="skill-card card-glass">
+            <h3 class="skill-card__title">JavaScript</h3>
+            <p class="skill-card__text">إضافة التفاعلات، الرسوم الحركية، وتجربة مستخدم ديناميكية.</p>
+            <div class="skill-card__meter">
+              <div class="skill-card__fill" style="--skill-level: 85%"></div>
+            </div>
+            <span class="skill-card__value">متقدم</span>
+          </article>
+
+          <!-- تصميم واجهات -->
+          <article class="skill-card card-glass">
+            <h3 class="skill-card__title">Responsive Design</h3>
+            <p class="skill-card__text">جعل الموقع متجاوبًا مع الهاتف والكمبيوتر والأجهزة اللوحية.</p>
+            <div class="skill-card__meter">
+              <div class="skill-card__fill" style="--skill-level: 93%"></div>
+            </div>
+            <span class="skill-card__value">خبير</span>
+          </article>
+
+          <article class="skill-card card-glass">
+            <h3 class="skill-card__title">UI / UX Design</h3>
+            <p class="skill-card__text">تصميم واجهات منظمة وسهلة الاستخدام للاعب والمستخدم العادي.</p>
+            <div class="skill-card__meter">
+              <div class="skill-card__fill" style="--skill-level: 88%"></div>
+            </div>
+            <span class="skill-card__value">متقدم</span>
+          </article>
+
+          <article class="skill-card card-glass">
+            <h3 class="skill-card__title">Animations & Interactive Effects</h3>
+            <p class="skill-card__text">إضافة حركات ناعمة ومؤثرات تفاعلية تعطي إحساسًا بالتقنية والألعاب.</p>
+            <div class="skill-card__meter">
+              <div class="skill-card__fill" style="--skill-level: 82%"></div>
+            </div>
+            <span class="skill-card__value">متقدم</span>
+          </article>
+
+          <!-- أدوات العمل -->
+          <article class="skill-card card-glass">
+            <h3 class="skill-card__title">أدوات العمل</h3>
+            <p class="skill-card__text">Visual Studio Code · Git / GitHub · أدوات تصميم واجهات حديثة.</p>
+            <div class="skill-card__meter">
+              <div class="skill-card__fill" style="--skill-level: 88%"></div>
+            </div>
+            <span class="skill-card__value">متمكن</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="section__eyebrow">Projects</p>
+          <h2 class="section__title">Featured Projects</h2>
+          <p class="section__description section__description--narrow">
+            A selection of projects I have built and worked on، تركز على واجهات ويب حديثة ومتاجر ألعاب رقمية احترافية.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card card-glass reveal-on-scroll" data-reveal-delay="0">
+            <div class="project-card__media">
+              <div class="project-card__badge">Featured Project</div>
+              <img
+                src="https://i.pinimg.com/736x/b4/28/eb/b428eb8bb9c8b5a6b4c55c703daab365.jpg"
+                alt="واجهة AL LORD STORE"
+                class="project-card__image"
+              />
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">AL LORD STORE</h3>
+                <p class="project-card__subtitle">Digital gaming top‑up platform for popular mobile games.</p>
+              </div>
+              <p class="project-card__description">
+                منصة شحن رقمية سريعة وآمنة مصممة للاعبين الذين يبحثون عن تجربة شبيهة بمتاجر الألعاب الاحترافية،
+                مع مسار واضح من اختيار اللعبة وحتى إتمام عملية الشحن.
+              </p>
+
+              <div class="project-card__chips">
+                <span class="chip">Mobile Legends</span>
+                <span class="chip">Call of Duty Mobile</span>
+                <span class="chip">Roblox</span>
+                <span class="chip">FIFA Mobile</span>
+                <span class="chip">PES Mobile</span>
+              </div>
+
+              <div class="project-card__tech">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+
+              <div class="project-card__actions">
+                <a href="https://34353ygydktburhf-source.github.io/allord.store/" target="_blank" rel="noreferrer" class="btn btn--primary btn--sm">
+                  Live Demo
+                </a>
+                <a href="#" class="btn btn--ghost btn--sm">
+                  View Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 1: School App (Not responsive warning) -->
+          <article class="project-card card-glass project-card--warning reveal-on-scroll" data-reveal-delay="80">
+            <div class="project-card__media">
+              <img
+                src="https://i.pinimg.com/736x/8f/3b/25/8f3b25c78f9f235e4c7287f76e8acd78.jpg"
+                alt="تطبيق مدرسي ابتدائي تعليمي"
+                class="project-card__image"
+              />
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">تطبيق مدرسي ابتدائي تعليمي</h3>
+                <p class="project-card__subtitle">منصة تعليمية تفاعلية لطلاب المرحلة الابتدائية.</p>
+              </div>
+              <p class="project-card__description">
+                تطبيق ويب يقدم واجهة مخصصة للطلاب الصغار مع صفحات لعرض المواد والأنشطة التعليمية بطريقة بسيطة
+                وألوان مريحة.
+              </p>
+              <p class="project-card__note">
+                ⚠ هذا المشروع غير متجاوب مع الهواتف حاليًا، يُفضّل فتحه من جهاز لوحي أو كمبيوتر/لابتوب للاستمتاع
+                بالتجربة الكاملة.
+              </p>
+              <div class="project-card__tech">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://34353ygydktburhf-source.github.io/-78/" target="_blank" rel="noreferrer" class="btn btn--primary btn--sm">
+                  Live Demo
+                </a>
+                <a href="#" class="btn btn--ghost btn--sm">
+                  View Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Advanced Top-Up App with Admin -->
+          <article class="project-card card-glass reveal-on-scroll" data-reveal-delay="140">
+            <div class="project-card__media">
+              <img
+                src="https://i.pinimg.com/736x/c7/47/3a/c7473a29fa5e62893da35fa360504985.jpg"
+                alt="تطبيق شحن ألعاب مع لوحة تحكم متقدمة"
+                class="project-card__image"
+              />
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">تطبيق شحن ألعاب مع أدمن متقدم</h3>
+                <p class="project-card__subtitle">نظام شحن ألعاب مع لوحة تحكم لإدارة الطلبات والباقات.</p>
+              </div>
+              <p class="project-card__description">
+                تطبيق شحن يوفر واجهة للاعبين لإتمام عمليات الشحن، مع لوحة تحكم للأدمن لمتابعة الطلبات وتحديث
+                الأسعار والباقات بشكل مرن.
+              </p>
+              <div class="project-card__tech">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://asset-manager--allord7.replit.app" target="_blank" rel="noreferrer" class="btn btn--primary btn--sm">
+                  Live Demo
+                </a>
+                <a href="#" class="btn btn--ghost btn--sm">
+                  View Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Responsive Gaming Store -->
+          <article class="project-card card-glass reveal-on-scroll" data-reveal-delay="200">
+            <div class="project-card__media">
+              <img
+                src="https://i.pinimg.com/736x/ce/44/fa/ce44fa88c64df49d6c66cbdf291e1f09.jpg"
+                alt="متجر ألعاب مميز ومجاوب"
+                class="project-card__image"
+              />
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-card__header">
+                <h3 class="project-card__title">متجر ألعاب مميز ومجاوب</h3>
+                <p class="project-card__subtitle">واجهة متجر ألعاب متجاوبة مع جميع الأجهزة.</p>
+              </div>
+              <p class="project-card__description">
+                تصميم متجر ألعاب بواجهة داكنة، بطاقات لعرض الباقات والألعاب، وتجربة مستخدم مريحة على الهاتف
+                والكمبيوتر.
+              </p>
+              <div class="project-card__tech">
+                <span class="tech-badge">HTML</span>
+                <span class="tech-badge">CSS</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://34353ygydktburhf-source.github.io/ALLORD-TEST/" target="_blank" rel="noreferrer" class="btn btn--primary btn--sm">
+                  Live Demo
+                </a>
+                <a href="#" class="btn btn--ghost btn--sm">
+                  View Code
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="section__eyebrow">الخدمات</p>
+          <h2 class="section__title">ما الذي يمكنني تقديمه لك؟</h2>
+          <p class="section__description section__description--narrow">
+            أعمل مع الأفراد والمتاجر الرقمية وأصحاب المشاريع لتصميم وتطوير واجهات ويب احترافية تركز على
+            تجربة المستخدم ووضوح خطوات الشراء.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card card-glass">
+            <h3 class="service-card__title">تطوير مواقع ويب حديثة</h3>
+            <p class="service-card__text">
+              بناء مواقع سريعة، آمنة، ومتجاوبة باستخدام HTML وCSS وJavaScript مع تصميم مستوحى من عالم الألعاب.
+            </p>
+          </article>
+
+          <article class="service-card card-glass">
+            <h3 class="service-card__title">تصميم صفحات Landing Page</h3>
+            <p class="service-card__text">
+              صفحات موجهة للتحويل (Conversion) لحملات الإعلانات والمنتجات الرقمية مع رسائل واضحة وأزرار دعوة
+              لاتخاذ إجراء قوية.
+            </p>
+          </article>
+
+          <article class="service-card card-glass">
+            <h3 class="service-card__title">مواقع متاجر شحن الألعاب</h3>
+            <p class="service-card__text">
+              تطوير متاجر متخصصة لشحن الألعاب الرقمية مع واجهة شبيهة بمتاجر الألعاب الشهيرة ونظام باقات منظم.
+            </p>
+          </article>
+
+          <article class="service-card card-glass">
+            <h3 class="service-card__title">تصميم UI / UX</h3>
+            <p class="service-card__text">
+              تصميم واجهات وتجربة مستخدم مخصصة لمنتجك، من الهيكل الأولي (Wireframe) إلى التصميم النهائي.
+            </p>
+          </article>
+
+          <article class="service-card card-glass">
+            <h3 class="service-card__title">واجهات ويب مخصصة</h3>
+            <p class="service-card__text">
+              بناء لوحات تحكم، صفحات إدارة، وأنظمة عرض منتجات وخدمات تناسب مشروعك بالضبط.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- الإنجازات -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <p class="section__eyebrow">الإنجازات</p>
+          <h2 class="section__title">أرقام تعكس شغفي بالتطوير.</h2>
+          <p class="section__description section__description--narrow">
+            نظرة سريعة على ما أنجزته حتى الآن في مجال تطوير الويب ومتاجر الألعاب الرقمية.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement card-glass">
+            <span class="achievement__label">مشاريع مكتملة</span>
+            <span class="achievement__value" data-counter data-target="35">6</span>
+            <span class="achievement__note">مواقع ومتاجر وصفحات هبوط</span>
+          </article>
+
+          <article class="achievement card-glass">
+            <span class="achievement__label">تقنيات مستخدمة</span>
+            <span class="achievement__value" data-counter data-target="12">3</span>
+            <span class="achievement__note">أدوات وتقنيات في واجهات الويب</span>
+          </article>
+
+          <article class="achievement card-glass">
+            <span class="achievement__label">منصات ألعاب</span>
+            <span class="achievement__value" data-counter data-target="7">4</span>
+            <span class="achievement__note">متاجر وخدمات شحن رقمية</span>
+          </article>
+
+          <article class="achievement card-glass">
+            <span class="achievement__label">خدمات مقدَّمة</span>
+            <span class="achievement__value" data-counter data-target="5">4</span>
+            <span class="achievement__note">مجالات متخصصة في تطوير الويب</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- التواصل -->
+    <section class="section" id="contact">
+      <div class="container section__inner section__inner--split">
+        <div class="section__header">
+          <p class="section__eyebrow">التواصل</p>
+          <h2 class="section__title">لنحوّل فكرتك إلى منصة رقمية حقيقية.</h2>
+          <p class="section__description">
+            إذا كان لديك فكرة لمتجر شحن ألعاب، صفحة هبوط لمنتج رقمي، أو منصة ويب تريد أن تبدو احترافية وتعمل
+            بسلاسة؛ يسعدني العمل معك على تنفيذها.
+          </p>
+          <p class="section__description">
+            يمكنك التواصل معي عبر القنوات التالية، وسأرد عليك في أقرب وقت ممكن.
+          </p>
+        </div>
+
+        <div class="contact-card card-glass">
+          <h3 class="contact-card__title">قنوات التواصل المتاحة</h3>
+          <p class="contact-card__hint">
+            اضغط على الوسيلة المناسبة لك لبدء المحادثة. الروابط التالية حقيقية ويمكن استخدامها مباشرة.
+          </p>
+          <div class="contact-card__grid contact-card__grid--icons">
+            <a href="https://wa.me/+201063006506" target="_blank" rel="noreferrer" class="contact-chip contact-chip--whatsapp-business">
+              <span class="contact-chip__icon">💼</span>
+              <span class="contact-chip__label">WhatsApp Business</span>
+              <span class="contact-chip__value">للمشاريع والاتفاقات الرسمية</span>
+            </a>
+
+            <a href="https://wa.me/+201063006506" target="_blank" rel="noreferrer" class="contact-chip contact-chip--whatsapp">
+              <span class="contact-chip__icon">💬</span>
+              <span class="contact-chip__label">WhatsApp</span>
+              <span class="contact-chip__value">تواصل سريع ومباشر</span>
+            </a>
+
+            <a href="https://www.facebook.com/share/1DhkSo7D3R/" target="_blank" rel="noreferrer" class="contact-chip contact-chip--facebook">
+              <span class="contact-chip__icon">📘</span>
+              <span class="contact-chip__label">Facebook</span>
+              <span class="contact-chip__value">متابعة آخر الأعمال والتحديثات</span>
+            </a>
+
+            <a href="https://www.instagram.com/0_allord?igsh=bnAzc2NyNXpleGN0" target="_blank" rel="noreferrer" class="contact-chip contact-chip--instagram">
+              <span class="contact-chip__icon">📷</span>
+              <span class="contact-chip__label">Instagram</span>
+              <span class="contact-chip__value">لقطات من الواجهات والتصاميم</span>
+            </a>
+
+            <a href="https://t.me/allord00o" target="_blank" rel="noreferrer" class="contact-chip contact-chip--telegram">
+              <span class="contact-chip__icon">✈️</span>
+              <span class="contact-chip__label">Telegram</span>
+              <span class="contact-chip__value">تواصل مرن وسريع عبر تيليجرام</span>
+            </a>
+          </div>
+          <div class="contact-card__footer">
+            <span class="contact-card__tagline">زمن الاستجابة المعتاد: خلال ٢٤ ساعة.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">Abdullah Mustafa</span>
+        <span class="footer__tagline">تم بناء هذا الموقع للتعريف عن خدمتنا و اعطاء نيذه مختصره عني | واتمنا أن تكون اسعدتكم التجربه..</span>
+      </div>
+      <div class="footer__meta">
+        <span class="footer__meta-item">Frontend Web Developer</span>
+        <span class="footer__dot">•</span>
+        <span class="footer__meta-item">Digital Gaming Services Developer</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
